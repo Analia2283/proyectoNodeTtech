@@ -76,6 +76,6 @@ Para garantizar la seguridad, he implementado un middleware llamado authenticate
 
 ## Deploy
 
-- [Link]()
+- [Link](https://proyecto-node-ttech.vercel.app/)
 
 Proyecto desarrollado con fines académicos.
